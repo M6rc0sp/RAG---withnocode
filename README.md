@@ -1,21 +1,21 @@
 ## Como instalar
 
-´´bash
+```bash
 pip install -r requirements.txt
-´´
+```
 
 ## Como usar
 
-Primeiro tem que configurar as chaves de API no .env, estamos usando o LangSmith, Gemini e Unstructured.
-Unstructured foi necessário para ler os arquivos, o Gemini foi o modelo de IA para responder e o LsngSmith para criar os prompts e monitorar.
+Primeiro tem que configurar as chaves de API no .env, renomeando o arquivo .env.example para .env, estamos usando o LangSmith, Gemini e Unstructured.
+Unstructured foi necessário para ler os arquivos, o Gemini foi o modelo de IA para responder e o LangSmith para criar os prompts e monitorar.
 
 Depois disso configurado, é só colocar os arquivos para alimentar o conhecimento especíifico desejado na pasta docs, rodar o main.py e fazer a pergunta que quiser.
 
 Para rodar o main.py:
 
-´´bash
+```bash
 python main.py
-´´
+```
 
 ## Como funciona
 
